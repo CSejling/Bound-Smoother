@@ -1,0 +1,6 @@
+# This file contains an example of a smooth
+
+# The object 'lower' contains values of the lower endpoint of the causal bound evaluates at the domain points 'times'. The object 'upper' contains the upper endpoint values. 
+
+l.smooth <- loess(lower ~ times, degree = 1, span = 0.25)
+u.smooth <- loess(upper ~ times, degree = 1, span = 0.25)
